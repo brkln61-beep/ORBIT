@@ -63,3 +63,36 @@ def test_status():
     app.stop()
 
     assert app.status() is False
+
+def test_start_returns_true():
+    app = OrbitApp()
+
+    result = app.start()
+
+    assert result is True
+
+
+def test_start_returns_false_if_already_running():
+    app = OrbitApp()
+
+    app.start()
+    result = app.start()
+
+    assert result is False
+
+
+def test_stop_returns_true():
+    app = OrbitApp()
+
+    app.start()
+    result = app.stop()
+
+    assert result is True
+
+
+def test_stop_returns_false_if_already_stopped():
+    app = OrbitApp()
+
+    result = app.stop()
+
+    assert result is False
