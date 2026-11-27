@@ -1,9 +1,10 @@
 from config import APP_NAME, DEBUG, VERSION
 from core.app import OrbitApp
 
-app = OrbitApp()
 
 def main():
+    app = OrbitApp()
+    
     print(f"Запуск приложения: {APP_NAME}")
     print(f"Версия: {VERSION}")
     print(f"Режим отладки: {DEBUG}")
