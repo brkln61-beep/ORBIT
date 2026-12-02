@@ -54,15 +54,15 @@ def test_restart_app():
 def test_status():
     app = OrbitApp()
 
-    assert app.status() is False
+    assert app.is_running is False
 
     app.start()
 
-    assert app.status() is True
+    assert app.is_running is True
 
     app.stop()
 
-    assert app.status() is False
+    assert app.is_running is False
 
 def test_start_returns_true():
     app = OrbitApp()
